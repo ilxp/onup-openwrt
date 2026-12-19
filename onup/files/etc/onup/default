@@ -23,7 +23,7 @@ TARGET_PROFILE=x86_64
 x86_Boot_Method=auto
 
 # ============ 镜像(可选,留空 = 直连) ============
-Mirror_List=https://gh-proxy.org,https://ghfast.top,https://ghproxy.net
+Mirror_List=https://gh-proxy.com,https://ghproxy.io,https://ghproxy.net
 #Mirror_List=
 Mirror_Random=1
 Mirror_Retry=1
